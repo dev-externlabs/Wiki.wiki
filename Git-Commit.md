@@ -1,13 +1,13 @@
-# Git Commit
 ```
 <type> [task ID]: <Description>
 [Optional Commit Body]
 ```
 
-## <Type> could be bollowing:
+## <Type> could be following:
 ```
 1. Fix: Bug fix
 2. Fet: New feature
+3. WIP: Work in progress
 3. Style: For any styling
 4. Ref: Refectoring
 5. Test: Testing
